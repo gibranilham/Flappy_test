@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>2P Flappy MVP</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="lobby" class="panel">
+        <h1>2P Flappy</h1>
+        <p class="subtitle">Tap to flap. Highest score wins.</p>
+
+        <div class="row">
+          <button id="playWithFriendBtn">Play with Friend</button>
+        </div>
+
+        <div class="row join-row">
+          <input id="roomCodeInput" maxlength="5" placeholder="Room code" />
+          <button id="joinRoomBtn">Join Room</button>
+        </div>
+
+        <div class="colors">
+          <p>Bird Color</p>
+          <div id="colorPicker" class="color-picker"></div>
+        </div>
+
+        <div class="status-row">
+          <span id="loadingSpinner" class="spinner hidden" aria-hidden="true"></span>
+          <p id="lobbyStatus" class="status">Create or join a room.</p>
+        </div>
+        <p id="roomCodeText" class="room-code"></p>
+        <div id="inviteWrap" class="invite hidden">
+          <p>Invite Link</p>
+          <div class="row join-row">
+            <input id="inviteLinkInput" readonly />
+            <button id="copyInviteBtn">Copy</button>
+          </div>
+          <button id="startMatchBtn" class="hidden">Start Match</button>
+        </div>
+      </section>
+
+      <section id="hud" class="hud hidden">
+        <div id="selfScore">You: 0</div>
+        <div id="oppScore">Opponent: 0</div>
+        <div id="countdown">Waiting...</div>
+      </section>
+
+      <canvas id="gameCanvas" class="hidden"></canvas>
+
+      <section id="result" class="panel hidden">
+        <h2 id="resultTitle">Match Over</h2>
+        <p id="resultText"></p>
+        <button id="backToLobbyBtn">Back to Lobby</button>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+    <script src="./net.js"></script>
+  </body>
+</html>

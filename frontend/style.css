@@ -1,0 +1,161 @@
+:root {
+  color-scheme: dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f1525;
+  color: #f4f6ff;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  gap: 12px;
+}
+
+.panel {
+  width: min(94vw, 420px);
+  background: #1a2440;
+  border: 1px solid #324169;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+h1,
+h2,
+p {
+  margin: 0 0 10px;
+}
+
+.subtitle {
+  color: #a9b6dc;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+input,
+button {
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid #3a4d7b;
+  background: #15203c;
+  color: #f4f6ff;
+  font-size: 16px;
+}
+
+input {
+  flex: 1;
+  padding: 0 12px;
+  text-transform: uppercase;
+}
+
+button {
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+.join-row button {
+  min-width: 90px;
+}
+
+.color-picker {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.color-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #5f75a8;
+}
+
+.color-dot.active {
+  outline: 3px solid #fff;
+  outline-offset: 1px;
+}
+
+.status {
+  color: #b5c2e7;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-row .status {
+  margin-bottom: 0;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(181, 194, 231, 0.35);
+  border-top-color: #b5c2e7;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.room-code {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.invite p {
+  margin-bottom: 6px;
+  color: #b5c2e7;
+}
+
+#inviteLinkInput {
+  font-size: 13px;
+}
+
+#startMatchBtn {
+  width: 100%;
+}
+
+.hud {
+  width: min(94vw, 420px);
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 700;
+}
+
+#countdown {
+  color: #ffe08a;
+}
+
+#gameCanvas {
+  width: min(94vw, 420px);
+  height: min(70vh, 700px);
+  border: 1px solid #324169;
+  border-radius: 14px;
+  background: #70c5ff;
+  touch-action: manipulation;
+}
+
+.hidden {
+  display: none !important;
+}
